@@ -103,7 +103,6 @@ export default function Navbar() {
         >
           <div 
             className="relative w-full max-w-4xl mx-auto"
-            onMouseLeave={() => setActiveModal(null)}
           >
             <button 
               onClick={() => setActiveModal(null)}
